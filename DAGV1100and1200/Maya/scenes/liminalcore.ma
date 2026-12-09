@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: liminalcore.ma
-//Last modified: Tue, Dec 08, 2026 08:55:24 PM
+//Last modified: Tue, Dec 08, 2026 09:54:12 PM
 //Codeset: 1252
 requires maya "2027";
 requires -nodeType "sweepMeshCreator" -dataType "sweepMeshData" -dataType "sweepProfileData"
@@ -16,7 +16,7 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "30006487-4062-9FF8-F758-E6A4D90F7FBB";
+fileInfo "UUID" "DD4B53A8-46CB-4CAE-AC11-BEACCBDA9347";
 createNode transform -s -n "persp";
 	rename -uid "C2B97683-4035-C06B-05B8-57A78BE14F29";
 	setAttr ".v" no;
